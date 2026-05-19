@@ -1,0 +1,1041 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|CMake Overview Pages||{B1CAA5B0-FEB1-4350-8AB9-F895876842F2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\Global.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\Global.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsWithdrawScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsWithdrawScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsUser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsUpdateUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateCurrencyRateScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsUpdateCurrencyRateScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsUpdateClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransferScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsTransferScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransactionMenuScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsTransactionMenuScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsString.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsString.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsPerson.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsPerson.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsManageUsersScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsManageUsersScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLogScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsLogScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLoginScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsLoginScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsListUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListCurrenciesScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsListCurrenciesScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsListClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsInput.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsInput.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsFindCurrencyScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsFindCurrencyScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDepositScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsDepositScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsDeleteUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsDeleteClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsDate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyExchangeScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsCurrencyExchangeScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyCalculatorScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsCurrencyCalculatorScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrency.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsCurrency.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsClintMainScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsClintMainScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsAddUserScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Source\\clsAddClintScreen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\CurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\CurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateCurrencyRateScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsUpdateCurrencyRateScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsUpdateClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferLogScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsTransferLogScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransactionMenuScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsTransactionMenuScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsPerson.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsPerson.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsManageUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsManageUsersScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLogScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsLogScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsListUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListCurrenciesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsListCurrenciesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsListClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsInput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsInput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsFindCurrencyScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsFindCurrencyScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsDeleteClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsCurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyCalculatorScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsCurrencyCalculatorScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClintMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsClintMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClint.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsClint.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsAddClintScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\claDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\claDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Include\\clsAddUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CMake Overview Pages",
+              "DocumentMoniker": "CMake Overview Pages",
+              "ToolTip": "CMake Overview Pages",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-17T19:15:14.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\main.cpp",
+              "RelativeDocumentMoniker": "Source\\main.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\main.cpp",
+              "RelativeToolTip": "Source\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:12:01.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\Global.cpp",
+              "RelativeDocumentMoniker": "Source\\Global.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\Global.cpp",
+              "RelativeToolTip": "Source\\Global.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:52.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsWithdrawScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsWithdrawScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsWithdrawScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsWithdrawScreen.cpp",
+              "RelativeToolTip": "Source\\clsWithdrawScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:49.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsUser.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUser.cpp",
+              "RelativeDocumentMoniker": "Source\\clsUser.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUser.cpp",
+              "RelativeToolTip": "Source\\clsUser.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:45.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsUpdateUserScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateUserScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsUpdateUserScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateUserScreen.cpp",
+              "RelativeToolTip": "Source\\clsUpdateUserScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:40.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsUpdateCurrencyRateScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateCurrencyRateScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsUpdateCurrencyRateScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateCurrencyRateScreen.cpp",
+              "RelativeToolTip": "Source\\clsUpdateCurrencyRateScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:38.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsUpdateClintScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateClintScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsUpdateClintScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsUpdateClintScreen.cpp",
+              "RelativeToolTip": "Source\\clsUpdateClintScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:36.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsTransferScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransferScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsTransferScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransferScreen.cpp",
+              "RelativeToolTip": "Source\\clsTransferScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:34.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsTransactionMenuScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransactionMenuScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsTransactionMenuScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsTransactionMenuScreen.cpp",
+              "RelativeToolTip": "Source\\clsTransactionMenuScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:25.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsString.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsString.cpp",
+              "RelativeDocumentMoniker": "Source\\clsString.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsString.cpp",
+              "RelativeToolTip": "Source\\clsString.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:23.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsScreen.cpp",
+              "RelativeToolTip": "Source\\clsScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:17.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsPerson.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsPerson.cpp",
+              "RelativeDocumentMoniker": "Source\\clsPerson.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsPerson.cpp",
+              "RelativeToolTip": "Source\\clsPerson.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:15.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "clsManageUsersScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsManageUsersScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsManageUsersScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsManageUsersScreen.cpp",
+              "RelativeToolTip": "Source\\clsManageUsersScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:13.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "clsLogScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLogScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsLogScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLogScreen.cpp",
+              "RelativeToolTip": "Source\\clsLogScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:11.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "clsLoginScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLoginScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsLoginScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsLoginScreen.cpp",
+              "RelativeToolTip": "Source\\clsLoginScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:08.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsListUserScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListUserScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsListUserScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListUserScreen.cpp",
+              "RelativeToolTip": "Source\\clsListUserScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:06.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsListCurrenciesScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListCurrenciesScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsListCurrenciesScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListCurrenciesScreen.cpp",
+              "RelativeToolTip": "Source\\clsListCurrenciesScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:03.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsListClintScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListClintScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsListClintScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsListClintScreen.cpp",
+              "RelativeToolTip": "Source\\clsListClintScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:11:01.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsInput.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsInput.cpp",
+              "RelativeDocumentMoniker": "Source\\clsInput.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsInput.cpp",
+              "RelativeToolTip": "Source\\clsInput.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:58.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "clsFindCurrencyScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsFindCurrencyScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsFindCurrencyScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsFindCurrencyScreen.cpp",
+              "RelativeToolTip": "Source\\clsFindCurrencyScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:53.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "clsDepositScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDepositScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsDepositScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDepositScreen.cpp",
+              "RelativeToolTip": "Source\\clsDepositScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:42.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "clsDeleteUserScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteUserScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsDeleteUserScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteUserScreen.cpp",
+              "RelativeToolTip": "Source\\clsDeleteUserScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:29.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "clsDeleteClintScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteClintScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsDeleteClintScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDeleteClintScreen.cpp",
+              "RelativeToolTip": "Source\\clsDeleteClintScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:27.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "clsDate.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDate.cpp",
+              "RelativeDocumentMoniker": "Source\\clsDate.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsDate.cpp",
+              "RelativeToolTip": "Source\\clsDate.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:24.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "clsCurrencyExchangeScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyExchangeScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsCurrencyExchangeScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyExchangeScreen.cpp",
+              "RelativeToolTip": "Source\\clsCurrencyExchangeScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:22.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "clsCurrencyCalculatorScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyCalculatorScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsCurrencyCalculatorScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrencyCalculatorScreen.cpp",
+              "RelativeToolTip": "Source\\clsCurrencyCalculatorScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:21.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "clsCurrency.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrency.cpp",
+              "RelativeDocumentMoniker": "Source\\clsCurrency.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsCurrency.cpp",
+              "RelativeToolTip": "Source\\clsCurrency.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:17.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "clsClintMainScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsClintMainScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsClintMainScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsClintMainScreen.cpp",
+              "RelativeToolTip": "Source\\clsClintMainScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:10:01.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "clsAddUserScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddUserScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsAddUserScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddUserScreen.cpp",
+              "RelativeToolTip": "Source\\clsAddUserScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:09:56.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "clsAddClintScreen.cpp",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddClintScreen.cpp",
+              "RelativeDocumentMoniker": "Source\\clsAddClintScreen.cpp",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Source\\clsAddClintScreen.cpp",
+              "RelativeToolTip": "Source\\clsAddClintScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-17T19:09:54.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Global.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\Global.h",
+              "RelativeDocumentMoniker": "Include\\Global.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\Global.h",
+              "RelativeToolTip": "Include\\Global.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:09:12.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CurrencyExchangeScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\CurrencyExchangeScreen.h",
+              "RelativeDocumentMoniker": "Include\\CurrencyExchangeScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\CurrencyExchangeScreen.h",
+              "RelativeToolTip": "Include\\CurrencyExchangeScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:09:10.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "clsWithdrawScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsWithdrawScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsWithdrawScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsWithdrawScreen.h",
+              "RelativeToolTip": "Include\\clsWithdrawScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:09:07.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "clsUser.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUser.h",
+              "RelativeDocumentMoniker": "Include\\clsUser.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUser.h",
+              "RelativeToolTip": "Include\\clsUser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:09:05.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "clsUpdateUserScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateUserScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsUpdateUserScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateUserScreen.h",
+              "RelativeToolTip": "Include\\clsUpdateUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:09:04.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "clsUpdateCurrencyRateScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateCurrencyRateScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsUpdateCurrencyRateScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateCurrencyRateScreen.h",
+              "RelativeToolTip": "Include\\clsUpdateCurrencyRateScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:58.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "clsUpdateClintScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateClintScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsUpdateClintScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsUpdateClintScreen.h",
+              "RelativeToolTip": "Include\\clsUpdateClintScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "clsTransferScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsTransferScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferScreen.h",
+              "RelativeToolTip": "Include\\clsTransferScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:55.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "clsTransferLogScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferLogScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsTransferLogScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransferLogScreen.h",
+              "RelativeToolTip": "Include\\clsTransferLogScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:51.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "clsTransactionMenuScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransactionMenuScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsTransactionMenuScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsTransactionMenuScreen.h",
+              "RelativeToolTip": "Include\\clsTransactionMenuScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:49.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "clsString.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsString.h",
+              "RelativeDocumentMoniker": "Include\\clsString.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsString.h",
+              "RelativeToolTip": "Include\\clsString.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:47.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "clsScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsScreen.h",
+              "RelativeToolTip": "Include\\clsScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:45.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "clsPerson.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsPerson.h",
+              "RelativeDocumentMoniker": "Include\\clsPerson.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsPerson.h",
+              "RelativeToolTip": "Include\\clsPerson.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:44.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "clsManageUsersScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsManageUsersScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsManageUsersScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsManageUsersScreen.h",
+              "RelativeToolTip": "Include\\clsManageUsersScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:40.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "clsLogScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLogScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsLogScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLogScreen.h",
+              "RelativeToolTip": "Include\\clsLogScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:38.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "clsLoginScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLoginScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsLoginScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsLoginScreen.h",
+              "RelativeToolTip": "Include\\clsLoginScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:35.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "clsListUserScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListUserScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsListUserScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListUserScreen.h",
+              "RelativeToolTip": "Include\\clsListUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:34.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "clsListCurrenciesScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListCurrenciesScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsListCurrenciesScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListCurrenciesScreen.h",
+              "RelativeToolTip": "Include\\clsListCurrenciesScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:32.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "clsListClintScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListClintScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsListClintScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsListClintScreen.h",
+              "RelativeToolTip": "Include\\clsListClintScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:23.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "clsInput.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsInput.h",
+              "RelativeDocumentMoniker": "Include\\clsInput.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsInput.h",
+              "RelativeToolTip": "Include\\clsInput.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:22.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "clsFindCurrencyScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsFindCurrencyScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsFindCurrencyScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsFindCurrencyScreen.h",
+              "RelativeToolTip": "Include\\clsFindCurrencyScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:19.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "clsDepositScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDepositScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsDepositScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDepositScreen.h",
+              "RelativeToolTip": "Include\\clsDepositScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:14.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "clsDeleteUserScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteUserScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsDeleteUserScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteUserScreen.h",
+              "RelativeToolTip": "Include\\clsDeleteUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:11.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "clsDeleteClintScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteClintScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsDeleteClintScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDeleteClintScreen.h",
+              "RelativeToolTip": "Include\\clsDeleteClintScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:05.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "clsDate.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDate.h",
+              "RelativeDocumentMoniker": "Include\\clsDate.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsDate.h",
+              "RelativeToolTip": "Include\\clsDate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:04.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "clsCurrencyExchangeScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyExchangeScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsCurrencyExchangeScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyExchangeScreen.h",
+              "RelativeToolTip": "Include\\clsCurrencyExchangeScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:02.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "clsCurrencyCalculatorScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyCalculatorScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsCurrencyCalculatorScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrencyCalculatorScreen.h",
+              "RelativeToolTip": "Include\\clsCurrencyCalculatorScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:08:00.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "clsCurrency.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrency.h",
+              "RelativeDocumentMoniker": "Include\\clsCurrency.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsCurrency.h",
+              "RelativeToolTip": "Include\\clsCurrency.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:58.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "clsClintMainScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClintMainScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsClintMainScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClintMainScreen.h",
+              "RelativeToolTip": "Include\\clsClintMainScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:57.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "clsClint.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClint.h",
+              "RelativeDocumentMoniker": "Include\\clsClint.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsClint.h",
+              "RelativeToolTip": "Include\\clsClint.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:55.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "clsAddClintScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddClintScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsAddClintScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddClintScreen.h",
+              "RelativeToolTip": "Include\\clsAddClintScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:40.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "claDate.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\claDate.h",
+              "RelativeDocumentMoniker": "Include\\claDate.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\claDate.h",
+              "RelativeToolTip": "Include\\claDate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:38.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "clsAddUserScreen.h",
+              "DocumentMoniker": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddUserScreen.h",
+              "RelativeDocumentMoniker": "Include\\clsAddUserScreen.h",
+              "ToolTip": "C:\\Users\\saqer\\Downloads\\ProgrammingAdvices-main\\ProgrammingAdvices-main\\11 - OOP as it Should Be (Applications)\\Include\\clsAddUserScreen.h",
+              "RelativeToolTip": "Include\\clsAddUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-06-17T19:07:34.096Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
